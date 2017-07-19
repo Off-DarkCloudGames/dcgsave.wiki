@@ -9,3 +9,7 @@ DCG Save was originally an asset being sold on the Unity Asset store as _DGSave_
 * 1.0.2 - plyBlox blocks added
 * 1.0.1 - Fix added for deserialization bug
 * 1.0.0 - Initial Creation
+
+### Known Bugs
+
+* Resource loading not yet implemented
